@@ -5,4 +5,4 @@ fs.unlink('demo-2.html', (err)=>{
     }else{
         console.log('file deleted successfully')
     }
-})
+});
